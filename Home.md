@@ -1,8 +1,8 @@
 # Petio Wiki
 
 - Installation
-    1. [Docker Compose](Installation.md#docker-compose)
-    2. [Linux](Installation.md#linux)
-    3. [Windows](Installation.md#windows)
-- [Configuration](Configuration.md)
-- [Troubleshooting](Troubleshooting.md)
+    1. [Docker Compose](https://github.com/petio-team/petio-docs/wiki/Installation#docker-compose)
+    2. [Linux](https://github.com/petio-team/petio-docs/wiki/Installation#linux)
+    3. [Windows](https://github.com/petio-team/petio-docs/wiki/Installation#windows)
+- [Configuration](https://github.com/petio-team/petio-docs/wiki/Configuration)
+- [Troubleshooting](https://github.com/petio-team/petio-docs/wiki/Troubleshooting)
