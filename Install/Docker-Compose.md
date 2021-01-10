@@ -1,0 +1,43 @@
+# Docker Compose
+
+We will go over how to install Petio using [Docker Compose](https://docs.docker.com/compose/).
+
+In this example, `petio` and `mongo` are on a network called `mern-app`.
+
+```YAML
+version: "3"
+networks:
+  mern-app:
+    driver: bridge
+services:
+  petio:
+    container_name: petio
+    image: ghcr.io/petio-team/petio:latest
+    hostname: petio
+    logging:
+      driver: json-file
+      options:
+        max-file: 10
+        max-size: 200k
+    networks:
+      - mern-app
+    ports:
+      - 7777:7777
+    volumes:
+      - /path/to/config:/app/api/config
+  mongo:
+    container_name: mongo
+    image: mongo:latest
+    hostname: mongo
+    logging:
+      driver: json-file
+      options:
+        max-file: 10
+        max-size: 200k
+    networks:
+      - mern-app
+    ports:
+      - 27017:27017
+    volumes:
+      - /path/to/db:/data/db
+```
