@@ -57,6 +57,6 @@ After you spin up the container using `docker-compose up -d`, you can navigate t
 ## Windows
 1. Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases).
 2. Run the file as admin and follow the instructions.
-3. Navigate to `http://<ip or hostname>:7777/admin` and start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#plex)
+3. Navigate to `http://<ip or hostname>:7777/admin` and start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#plex).
 
 ### Admin Panel
