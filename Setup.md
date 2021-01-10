@@ -1,4 +1,12 @@
-# Docker Compose
+# Overview
+
+Petio supports multiple installation methods and operating systems.
+
+- [Docker Compose](##Docker Compose)
+- Linux
+- Windows
+
+## Docker Compose
 
 We will go over how to install Petio using [Docker Compose](https://docs.docker.com/compose/).
 
