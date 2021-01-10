@@ -1,4 +1,4 @@
-# Overview
+# Installation
 
 Petio supports multiple installation methods and operating systems.
 
