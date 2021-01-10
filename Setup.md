@@ -2,7 +2,7 @@
 
 Petio supports multiple installation methods and operating systems.
 
-- [Docker Compose](##docker compose)
+- [Docker Compose](#docker compose)
 - Linux
 - Windows
 
