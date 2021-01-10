@@ -3,8 +3,8 @@
 Petio supports multiple installation methods and operating systems.
 
 - [Docker Compose](#docker-compose)
-- Linux
-- Windows
+- [Linux](#linux)
+- [Windows](#windows)
 
 ## Docker Compose
 
@@ -49,3 +49,7 @@ services:
     volumes:
       - /path/to/db:/data/db
 ```
+
+## Linux
+
+## Windows
