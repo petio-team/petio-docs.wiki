@@ -1,3 +1,11 @@
-# Overview
+# Configuration
 
-Petio integrates with Plex, Radarr and Sonarr.
+## General Settings
+
+### Email
+
+## Plex
+
+## Radarr
+
+## Sonarr

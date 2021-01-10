@@ -50,6 +50,10 @@ services:
       - /path/to/db:/data/db
 ```
 
+After you spin up the container, you can navigate to `http://<ip or hostname>:7777/admin` to start [configuring Petio](.\Configuration.md\#plex).
+
 ## Linux
 
 ## Windows
+
+### Admin Panel
