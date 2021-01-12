@@ -65,7 +65,7 @@ After you spin up the container using `docker-compose up -d`, you can navigate t
 * Register for Atlas [here](https://www.mongodb.com/cloud/atlas/register).
 * Create a free cluster.![Create free clusters](https://i.imgur.com/vENGUbl.jpg)
 *  Change the provider or region if you need to. It may take some time to create the cluster. ![Servers and Region](https://i.imgur.com/6nFScc3.jpg)
-* After the cluster is made, click on connect and select MongoDB Compass and follow the instructions on screen. Make sure to write down your password.![MongoDB Compass](https://i.imgur.com/NG5Z6Xs.jpg)
+* After the cluster is made, click on connect and select MongoDB Compass and follow the instructions on screen. Make sure to write down your password. ![MongoDB Compass](https://i.imgur.com/NG5Z6Xs.jpg)
 * Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases).
 * Navigate to `http://<ip or hostname>:7777/admin/`, setup Plex and when you get to the MongoDB setup, click on `mongo://` to switch it to `mongo+srv://` and copy the connection string from Atlas, without the `mongo+srv://` and the `/test` part and replace the `<password>` with your password.
 
