@@ -57,17 +57,19 @@ After you spin up the container using `docker-compose up -d`, you can navigate t
  In windows, there are two ways to connect to Mongo Database.
  ## **Option 1:** Using MongoDB Community Server
 * Download MongoDB Community Server [here](https://www.mongodb.com/try/download/community). The latest versions only support Windows 10 and Server 2019. If you are on older OS you need to download Community Server Edition v4.2.
-* Install MongoDB using instructions on screen.
-* Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases)
+* Install MongoDB using default instructions on screen.
+* Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases).
 * Navigate to `http://<ip or hostname>:7777/admin/`, setup Plex and when you get to the MongoDB setup, instead of `mongo:27017` use `localhost:27017`
  
 ###  **Option 2 :** Remote MongoDB hosting. *(Not Recommended)*
 * Register for Atlas [here](https://www.mongodb.com/cloud/atlas/register).
-* Create a free cluster. ![Create free clusters](https://i.imgur.com/vENGUbl.jpg)
+* Create a free cluster.![Create free clusters](https://i.imgur.com/vENGUbl.jpg)
 *  Change the provider or region if you need to. It may take some time to create the cluster. ![Servers and Region](https://i.imgur.com/6nFScc3.jpg)
-* After the cluster is made, click on connect and select MongoDB Compass and follow the instructions on screen. Make sure to write down your password.
-* Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases)
+* After the cluster is made, click on connect and select MongoDB Compass and follow the instructions on screen. Make sure to write down your password.![MongoDB Compass](https://i.imgur.com/NG5Z6Xs.jpg)
+* Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases).
 * Navigate to `http://<ip or hostname>:7777/admin/`, setup Plex and when you get to the MongoDB setup, click on `mongo://` to switch it to `mongo+srv://` and copy the connection string from Atlas, without the `mongo+srv://` and the `/test` part and replace the `<password>` with your password.
+
+**NOTE**: If your password contains any special characters you should encode it using [URLEncoder](https://www.urlencoder.org/).
 
 ## Mac
 
