@@ -63,8 +63,8 @@ The syntax should be `user:password@cluster.mongodb.net`
 
 **NOTE**: If your password contains any special characters you should encode it using [URLEncoder](https://www.urlencoder.org/).
 
-## Mac
-
 ## Linux
+
+## Mac
 
 ### Admin Panel
