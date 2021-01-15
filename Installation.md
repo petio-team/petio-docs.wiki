@@ -73,7 +73,7 @@ The syntax should be `user:password@cluster.mongodb.net`
 
 ## Mac
 
-**Note** Macs with the new M1 (arm64 arch) do not yet support mongo locally installed. Please use either Atlas could hosting or Docker
+**Note** Macs with the new M1 (arm64 arch) do not yet support mongo locally installed. Please use either Remote Hosted database or [Docker Compose](#docker-compose)
 
 ### Installing Petio
 
