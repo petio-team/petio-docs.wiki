@@ -46,7 +46,7 @@ After you spin up the container using `docker-compose up -d`, you can navigate t
 
 ## Windows
  In windows, there are two ways to connect to Mongo Database.
- ## **Option 1:** Using MongoDB Community Server
+ ### **Option 1:** Using MongoDB Community Server
 * Download MongoDB Community Server [here](https://www.mongodb.com/try/download/community). The latest version only support Windows 10 and Server 2019. If you are on older OS you need to download Community Server Edition v4.2.
 * Install MongoDB using default instructions on screen.
 * Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases).
