@@ -65,6 +65,20 @@ The syntax should be `user:password@cluster.mongodb.net`
 
 ## Linux
 
+### Installing Petio
+
+### Self hosted database
+
+### Remote Hosted database
+
 ## Mac
+
+**Note** Macs with the new M1 (arm64 arch) do not yet support mongo locally installed. Please use either Atlas could hosting or Docker
+
+### Installing Petio
+
+### Self hosted database
+
+### Remote Hosted database
 
 ### Admin Panel
