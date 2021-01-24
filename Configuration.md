@@ -72,13 +72,13 @@ You can obtain your Radarr API key by going to your Radarr instance and clicking
 
 ![radarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_1.png)
 
-## Radarr Step 3
+### Radarr Step 3
 
 Click `Save` and now hit `Test` to make sure you configured it correctly. You should see a little message near the top that says `Radarr Test Connection success!`
 
 ![radarr_setup_2](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_2.png)
 
-## Radarr Step 4
+### Radarr Step 4
 
 Now that we've tested the connection with Radarr we need to go specify the Radarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values and make sure you select the `Enabled` checkbox.
 
@@ -104,13 +104,13 @@ You can obtain your Sonarr API key by going to your Sonarr instance and clicking
 
 ![sonarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_1.png)
 
-## Sonarr Step 3
+### Sonarr Step 3
 
 Click `Save` and now hit `Test` to make sure you configured it correctly. You should see a little message near the top that says `Sonarr Test Connection success!`
 
 ![sonarr_setup_2](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_2.png)
 
-## Sonarr Step 4
+### Sonarr Step 4
 
 Now that we've tested the connection with Sonarr we need to go specify the Sonarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values and make sure you select the `Enabled` checkbox.
 
