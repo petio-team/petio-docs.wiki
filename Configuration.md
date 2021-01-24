@@ -1,26 +1,119 @@
 # Configuration
 
-## General Settings
-
-### Email
-
-## Plex
+## First Time Setup
 
 After installing Petio, and visting `http://<ip or hostname>:7777/admin` you will be presented with the following screen:
 
+### Step 1
+
 ![setup_screen_1](https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_1.png)
 
-Click `Login With Plex` and follow the steps to log in. After you log in with Plex you will need to specify your Petio specific admin credentials, by default it uses your Plex username and email but you still need to specify your own password.
+Click `Login With Plex` and follow the steps to log in.
+
+### Step 2
+
+After you log in with Plex you will need to specify your Petio specific admin credentials, by default it uses your Plex username and email but you still need to specify your own password.
 
 ![setup_screen_2](https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_2.png)
+
+### Step 3
 
 After setting up your credentials, you need to pick your Plex server
 
 ![setup_screen_3](https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_3.png)
 
+### Step 4
+
 Once you select your server, you need to configure how Petio will connect to your database. You will either use the self-hosted mongo instructions or the remote hosted mongo database instructions.
 
 ![setup_screen_4](https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_4.png)
+
+### Step 5
+
+If you configured everything correctly, the last screen you should look like this
+
+![setup_screen_5]((https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_5.png))
+
+## Step 6
+
+Once the last step is finished, you will be presented with a login screen. Use your Plex username and the password you set up on [Step 2](#step-2). You can now get started with configuring [Radarr](#radarr, [Sonarr](#sonarr) and start requesting!
+
+## General Settings
+
+The general settings tab has very simple settings that include the option to log in with Plex agan and test if the Plex connection exists. Additionall it contains the option to configure [Email Settings](#email) as well.
+
+### Email
+
+This settings are pretty self-explanatory. You will need to specify the username and password you use to authenticate with your SMPT server, more often than not this is the same username/email and password you use to log in.
+
+The port will depend on your email provider but most places will default to `587`.
+
+If you are using Google make sure to click on the link at the bottom to create a "less secure app" that gives you a one time password that allows you to bypass 2FA.
+
 ## Radarr
 
+You can add multiple Radarr servers to your Petio instance. This will show you how to connect an existing Radarr server to Petio.
+
+**Note: In the screenshots we assume you are using locally accessible docker containers that are on the same network and are on bridge mode.**
+
+### Radarr Step 1
+
+Click on `Add New`
+
+![radarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_0.png)
+
+### Radarr Step 2
+
+After clicking `Add New` you need to specify all your Radarr settings and give it a friendly name you can recognize. Your `host` and `port` fields will vary depending on what installation method you chose.
+
+If you are hosting Radarr behind a reverse proxy and have configured a base URL, you need to specify it on the `URL Base` field. If this all sounds like alien speak, you don't have to write anything there.
+
+You can obtain your Radarr API key by going to your Radarr instance and clicking on `Settings > General`.
+
+![radarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_1.png)
+
+## Radarr Step 3
+
+Click `Save` and now hit `Test` to make sure you configured it correctly. You should see a little message near the top that says `Radarr Test Connection success!`
+
+![radarr_setup_2](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_2.png)
+
+## Radarr Step 4
+
+Now that we've tested the connection with Radarr we need to go specify the Radarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values.
+
+![radarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_3.png)
+
+Once you are done hit `Save` and you are ready to requests movies!
+
 ## Sonarr
+
+### Sonarr Step 1
+
+Click on `Add New`
+
+![sonarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_0.png)
+
+### Sonarr Step 2
+
+After clicking `Add New` you need to specify all your Sonarr settings and give it a friendly name you can recognize. Your `host` and `port` fields will vary depending on what installation method you chose.
+
+If you are hosting Sonarr behind a reverse proxy and have configured a base URL, you need to specify it on the `URL Base` field. If this all sounds like alien speak, you don't have to write anything there.
+
+You can obtain your Sonarr API key by going to your Sonarr instance and clicking on `Settings > General`.
+
+![sonarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_1.png)
+
+## Sonarr Step 3
+
+Click `Save` and now hit `Test` to make sure you configured it correctly. You should see a little message near the top that says `Sonarr Test Connection success!`
+
+![sonarr_setup_2](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_2.png)
+
+## Sonarr Step 4
+
+Now that we've tested the connection with Sonarr we need to go specify the Sonarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values.
+
+![sonarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_3.png)
+
+Once you are done hit `Save` and you are ready to requests movies!
