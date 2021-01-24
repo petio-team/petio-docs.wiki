@@ -12,7 +12,7 @@ After installing Petio, and visting `http://<ip or hostname>:7777/admin` you wil
 
 Click `Login With Plex` and follow the steps to log in. After you log in with Plex you will need to specify your Petio specific admin credentials, by default it uses your Plex username and email but you still need to specify your own password.
 
-![setup_screen_2](/img/setup_screen_2.png)
+[[/img/setup_screen_2.png]]
 
 After setting up your credentials, you need to pick your Plex server
 
