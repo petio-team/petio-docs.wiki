@@ -32,7 +32,7 @@ Once you select your server, you need to configure how Petio will connect to you
 
 If you configured everything correctly, the last screen you should look like this
 
-![setup_screen_5]((https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_5.png))
+![setup_screen_5](https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_5.png)
 
 ## Step 6
 
