@@ -36,7 +36,7 @@ If you configured everything correctly, the last screen you should look like thi
 
 ### Step 6
 
-Once the last step is finished, you will be presented with a login screen. Use your Plex username and the password you set up on [Step 2](#step-2). You can now get started with configuring [Radarr](#radarr),[Sonarr](#sonarr) and start requesting!
+Once the last step is finished, you will be presented with a login screen. Use your Plex username and the password you set up on [Step 2](#step-2). You can now get started with configuring [Radarr](#radarr), [Sonarr](#sonarr) and start requesting!
 
 ## General Settings
 
