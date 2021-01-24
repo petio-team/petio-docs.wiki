@@ -93,7 +93,7 @@ The syntax should be `user:password@cluster.mongodb.net`
   * `shawl.exe add --name Petio -- "C:\path\to\petio.exe"`
 * Then, start the Petio service like so (if you used PowerShell, replace `sc` by `sc.exe`):
   * `sc start Petio`
-* Verify that Petio is running by navigating to [http://localhost:7777](http://localhost:7777) or by viewing the `.log` file that Shawl created for Petio in the same directory where you placed Shawl.
+* Verify that Petio is running by navigating to [http://localhost:7777/admin](http://localhost:7777/admin) or by viewing the `.log` file that Shawl created for Petio in the same directory where you placed Shawl.
 * To stop Petio, use
   * `sc stop Petio`.
 
