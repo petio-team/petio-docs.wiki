@@ -80,7 +80,7 @@ Click `Save` and now hit `Test` to make sure you configured it correctly. You sh
 
 ## Radarr Step 4
 
-Now that we've tested the connection with Radarr we need to go specify the Radarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values.
+Now that we've tested the connection with Radarr we need to go specify the Radarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values and make sure you select the `Enabled` checkbox.
 
 ![radarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_3.png)
 
@@ -112,8 +112,8 @@ Click `Save` and now hit `Test` to make sure you configured it correctly. You sh
 
 ## Sonarr Step 4
 
-Now that we've tested the connection with Sonarr we need to go specify the Sonarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values.
+Now that we've tested the connection with Sonarr we need to go specify the Sonarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values and make sure you select the `Enabled` checkbox.
 
 ![sonarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_3.png)
 
-Once you are done hit `Save` and you are ready to requests movies!
+Once you are done hit `Save` and you are ready to requests TV Shows!
