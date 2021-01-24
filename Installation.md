@@ -67,7 +67,8 @@ The syntax should be `user:password@cluster.mongodb.net`
 
 **NOTE**: If your password contains any special characters you should encode it using [URLEncoder](https://www.urlencoder.org/).
 
-## Recommended: Run Petio as a service using NSSM
+## Run Petio as a service
+### Recommended: Using NSSM
 
 * Download the latest release of [NSSM](https://nssm.cc/download)
 * Extract the zip folder anywhere you want on your system. We recommend the root of your `C:\` drive on a folder called `NSSM`.
@@ -81,6 +82,20 @@ The syntax should be `user:password@cluster.mongodb.net`
 * To start the service use `nssm start <servicename>`
 * To check if the service is up and running use `nssm status <servicename>`
 * If you later wish to remove this service use `nssm remove <servicename>`
+
+### Using Shawl
+
+* Grab the latest release of [Shawl](https://github.com/mtkennerly/shawl/releases).
+* Shawl is portable, so place it anywhere you want on your system; we recommend the root of your `C:\` drive in a folder called `Shawl`.
+* Open up an administrator command prompt and navigate to the directory where you placed Shawl. In our case:
+  * `cd C:\Shawl`
+* Create a service for Petio with Shawl using the command:
+  * `shawl.exe add --name Petio -- "C:\path\to\petio.exe"`
+* Then, start the Petio service like so (if you used PowerShell, replace `sc` by `sc.exe`):
+  * `sc start Petio`
+* Verify that Petio is running by navigating to [http://localhost:7777](http://localhost:7777) or by viewing the `.log` file that Shawl created for Petio in the same directory where you placed Shawl.
+* To stop Petio, use
+  * `sc stop Petio`.
 
 ## Linux
 
