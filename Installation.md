@@ -67,13 +67,17 @@ The syntax should be `user:password@cluster.mongodb.net`
 
 **NOTE**: If your password contains any special characters you should encode it using [URLEncoder](https://www.urlencoder.org/).
 
-### Optional run Petio as a service using NSSM:
+## Recommended: Run Petio as a service using NSSM
 
-* Download the latest release of NSSM: [Link](https://nssm.cc/download)
-* Extract the zip folder to a place to you remember.
-* Open a cmd window as admin and direct it to the NSSM folder. Example `cd C:\nssm\win64`
-* Type `nssm install <servicename>`, Then the NSSM service installer will start.
-* In the Application window direct the path to the Petio exe, and use the argument: `--port=7777`, then click install service.
+* Download the latest release of [NSSM](https://nssm.cc/download)
+* Extract the zip folder anywhere you want on your system. We recommend the root of your `C:\` drive on a folder called `NSSM`.
+  * Add the `NSSM` folder to your Windows Path.
+    * Go to Control Panel > System > Advanced System Settings
+    * Click on `Environment Variables` at the bottom
+    * Under `System Variables` scroll down until you see `Path` and double click on it
+    * Click `New` and type `C:\NSSM`
+* Type `nssm install <servicename>`, then the NSSM service installer will start.
+* In the `Application` window direct the path to where your `Petio.exe` is, and use the argument: `--port=7777`, then click install service.
 * To start the service use `nssm start <servicename>`
 * To check if the service is up and running use `nssm status <servicename>`
 * If you later wish to remove this service use `nssm remove <servicename>`
