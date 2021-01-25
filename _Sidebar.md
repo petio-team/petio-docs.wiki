@@ -2,7 +2,7 @@
 
 1. Installation
 
-    * Docker Compose
+    * [Docker Compose](#Docker-Compose)
     * Linux
     * MacOS
     * Windows
