@@ -1,3 +1,1 @@
-# Troubleshooting
-
-Have you tried turning it on and off yet?
+# Have you tried turning it on and off?
