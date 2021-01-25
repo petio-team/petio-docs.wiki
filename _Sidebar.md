@@ -1,13 +1,13 @@
 # Petio Wiki
 
-1. Installation
+1. [Installation](Installation)
 
-    * [Docker Compose](#Docker-Compose)
-    * Linux
-    * MacOS
-    * Windows
+    * [Docker Compose](Docker-Compose)
+    * [Linux](Linux)
+    * [MacOS](MacOS)
+    * [Windows](Windows)
 
-2. Configuration
+2. [Configuration](Configuration)
 
     * First Time Setup
     * General Settings
@@ -15,4 +15,4 @@
     * Radarr
     * Sonarr
 
-3. Troubleshooting
+3. [Troubleshooting](Troubleshooting)
