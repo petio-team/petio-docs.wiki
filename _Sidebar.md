@@ -9,10 +9,10 @@
 
 2. [Configuration](Configuration)
 
-    * First Time Setup
-    * General Settings
-        * Email
-    * Radarr
-    * Sonarr
+    * [First Time Setup](Configuration#first-time-setup)
+    * [General Settings](Configuration#general-settings)
+        * [Email](Configuration#email)
+    * [Radarr](Configuration#radarr)
+    * [Sonarr](Configuration#sonarr)
 
 3. [Troubleshooting](Troubleshooting)
