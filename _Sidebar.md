@@ -2,7 +2,17 @@
 
 1. Installation
 
-- Docker Compose
-- Linux
-- MacOS
-- Windows
+    * Docker Compose
+    * Linux
+    * MacOS
+    * Windows
+
+2. Configuration
+
+    * First Time Setup
+    * General Settings
+        * Email
+    * Radarr
+    * Sonarr
+
+3. Troubleshooting
