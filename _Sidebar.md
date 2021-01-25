@@ -1,13 +1,15 @@
 # Petio Wiki
 
-1. [Installation](Installation)
+1. [Home](Home)
+
+2. [Installation](Installation)
 
     * [Docker Compose](Docker-Compose)
     * [Linux](Linux)
     * [MacOS](MacOS)
     * [Windows](Windows)
 
-2. [Configuration](Configuration)
+3. [Configuration](Configuration)
 
     * [First Time Setup](Configuration#first-time-setup)
     * [General Settings](Configuration#general-settings)
@@ -15,4 +17,4 @@
     * [Radarr](Configuration#radarr)
     * [Sonarr](Configuration#sonarr)
 
-3. [Troubleshooting](Troubleshooting)
+4. [Troubleshooting](Troubleshooting)
