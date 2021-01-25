@@ -1,3 +1,5 @@
+# Installation
+
 We will go over how to install Petio using [Docker Compose](https://docs.docker.com/compose/).
 
 In this example, `petio` and `mongo` are on a network called `petio-network`.
