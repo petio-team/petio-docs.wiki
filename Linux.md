@@ -5,7 +5,8 @@
 * First make a directory for Petio: `sudo mkdir /opt/Petio`
 * Download the latest version of Petio: `sudo wget https://petio.tv/petio-0.2.18.1-alpha.zip`
 * Extract Petio to the directory we just made: `sudo unzip petio-0.2.18.1-alpha.zip -d /opt/Petio`
-* Run Petio: `sudo '/opt/Petio/bin/petio-linux'`
+* Start Petio: `sudo '/opt/Petio/bin/petio-linux'`
+* Navigate to http://<ip or hostname>:7777/admin/, setup Plex and when you get to the MongoDB setup, instead of mongo:27017 use localhost:27017
 
 ## Using MongoDB Locally
 ### Ubuntu 20.04:
