@@ -1,7 +1,7 @@
 # Installation
 
 ## Installing Petio
-## Ubuntu 20.04:
+### Ubuntu 20.04:
 ### First install MongoDB:
 * Import the public key used by the package management system: `wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`
 * Create the /etc/apt/sources.list.d/mongodb-org-4.4.list file: `echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list`
