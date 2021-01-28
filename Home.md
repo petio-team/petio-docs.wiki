@@ -2,10 +2,19 @@
 
 This wiki is currently maintained by the community for the community. Feel free to contribute :)
 
-- [Installation](https://github.com/petio-team/petio-docs/wiki/Installation)
-  - [Docker Compose](https://github.com/petio-team/petio-docs/wiki/Docker-Compose)
-  - [Windows](https://github.com/petio-team/petio-docs/wiki/Windows)
-  - [Mac](https://github.com/petio-team/petio-docs/wiki/MacOS)
-  - [Linux](https://github.com/petio-team/petio-docs/wiki/Linux)
-- [Configuration](https://github.com/petio-team/petio-docs/wiki/Configuration)
-- [Troubleshooting](https://github.com/petio-team/petio-docs/wiki/Troubleshooting)
+1. [Installation](Installation)
+
+    * [Docker Compose](Docker-Compose)
+    * [Linux](Linux)
+    * [MacOS](MacOS)
+    * [Windows](Windows)
+
+2. [Configuration](Configuration)
+
+    * [First Time Setup](Configuration#first-time-setup)
+    * [General Settings](Configuration#general-settings)
+        * [Email](Configuration#email)
+    * [Radarr](Configuration#radarr)
+    * [Sonarr](Configuration#sonarr)
+
+3. [Troubleshooting](Troubleshooting)
