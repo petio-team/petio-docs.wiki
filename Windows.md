@@ -1,6 +1,6 @@
 # Installation
 
-We recommend you install Petio as a service so it can start automatically everytime your system boots up. We recommend either [NSSM](#using-nssm) or [Shawl](#using-shawl)
+We recommend you install Petio as a service so it can start automatically everytime your system boots up. We recommend either [NSSM](#using-nssm) or [Shawl](#using-shawl).
 
 ## Installing Mongo
 
@@ -11,17 +11,17 @@ Petio supports two ways of connecting to a Mongo Database instance, [locally](#u
 * Download MongoDB Community Server [here](https://www.mongodb.com/try/download/community). The latest version only support Windows 10 and Server 2019. If you are on older OS you need to download Community Server Edition v4.2.
 * Install MongoDB using default instructions on screen.
 * Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases).
-* Navigate to `http://<ip or hostname>:7777/admin/`, setup Plex and when you get to the MongoDB setup, instead of `mongo:27017` use `localhost:27017`
+* Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup). When you get to the MongoDB setup, instead of `mongo:27017` use `localhost:27017`.
 
 ### Remote MongoDB Hosting
 
 * Register for Atlas [here](https://www.mongodb.com/cloud/atlas/register).
 * Create a free cluster.![createfreecluster](https://user-images.githubusercontent.com/54862871/104341754-26035880-5520-11eb-881d-1b46777a9ccd.jpg)
-* Change the provider or region if you need to. It may take some time to create the cluster. ![servers region](https://user-images.githubusercontent.com/54862871/104342007-6662d680-5520-11eb-815d-1f6d8b109df1.jpg)
+* Change the provider or region if you need to. It may take some time to create the cluster.![servers region](https://user-images.githubusercontent.com/54862871/104342007-6662d680-5520-11eb-815d-1f6d8b109df1.jpg)
 * After the cluster is made, click on connect and select MongoDB Compass and follow the instructions on screen.![mongodbcompass](https://user-images.githubusercontent.com/54862871/104342056-71b60200-5520-11eb-9c80-900e7fdf75c6.jpg)
 * Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases).
-* Navigate to `http://<ip or hostname>:7777/admin/`, setup Plex and when you get to the MongoDB setup, click on `mongo://` to switch it to `mongo+srv://` and copy the connection string from Atlas, without the `mongo+srv://` and `/test` and replace the `<password>` with your password.
-The syntax should be `user:password@cluster.mongodb.net`
+* Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup). When you get to the MongoDB setup, click on `mongo://` to switch it to `mongo+srv://` and copy the connection string from Atlas, without the `mongo+srv://` and `/test` and replace the `<password>` with your password.
+The syntax should be `user:password@cluster.mongodb.net`.
 
 **NOTE**: If your password contains any special characters you should encode it using [URLEncoder](https://www.urlencoder.org/).
 
@@ -43,19 +43,19 @@ nssm install petio
 ```
 
 * In the `Application` window direct the path to where your `Petio.exe` is, and use the argument: `--port=7777`, then click install service.
-* To start the service use
+* To start the service use:
 
 ```dos
 nssm start petio
 ```
 
-* To check if the service is up and running use
+* To check if the service is up and running use:
 
 ```dos
 nssm status petio
 ```
 
-* If you later wish to remove this service use
+* If you later wish to remove this service use:
 
 ```dos
 nssm remove petio
@@ -85,10 +85,10 @@ shawl.exe add --name Petio -- "C:\path\to\petio.exe"
 `sc start Petio`
 ```
 
-* Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup) or by viewing the `.log` file that Shawl created for Petio in the same directory where you placed Shawl.
-
 * To stop Petio, use
 
 ```dos
 sc stop Petio
 ```
+
+* Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup) or by viewing the `.log` file that Shawl created for Petio in the same directory where you placed Shawl.

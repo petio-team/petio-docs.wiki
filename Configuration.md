@@ -18,19 +18,19 @@ After you log in with Plex you will need to specify your Petio specific admin cr
 
 ### Step 3
 
-After setting up your credentials, you need to pick your Plex server
+After setting up your credentials, you need to pick your Plex server.
 
 ![setup_screen_3](https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_3.png)
 
 ### Step 4
 
-Once you select your server, you need to configure how Petio will connect to your database. You will either use the self-hosted mongo instructions or the remote hosted mongo database instructions.
+Once you select your server, you need to configure how Petio will connect to your database. You will either use the self-hosted MongoDB instructions or the remote hosted MongoDB database instructions for your OS. See sidebar for links to each OS.
 
 ![setup_screen_4](https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_4.png)
 
 ### Step 5
 
-If you configured everything correctly, the last screen you should look like this
+If you configured everything correctly, the last screen you should look like this.
 
 ![setup_screen_5](https://github.com/petio-team/petio-docs/blob/master/img/setup_screen_5.png)
 

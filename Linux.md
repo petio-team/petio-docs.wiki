@@ -23,6 +23,7 @@ sudo unzip petio-0.2.18.1-alpha.zip -d /opt/Petio
 ```
 
 * Start Petio:
+
 ```bash
 sudo '/opt/Petio/bin/petio-linux'
 ```
