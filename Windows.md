@@ -1,19 +1,19 @@
 # Installation
 
-We recommend you install Petio as a service so it can start automatically everytime your system boots up. Please read over [NSSM](#using-nssm) or [Shawl](#using-shawl)
+We recommend you install Petio as a service so it can start automatically everytime your system boots up. We recommend either [NSSM](#using-nssm) or [Shawl](#using-shawl)
 
 ## Installing Mongo
 
-Petio supports two ways of connecting to a Mongo Database Instance
+Petio supports two ways of connecting to a Mongo Database instance, [locally](#using-mongodb-locally) or [remote](#remote-mongodb-hosting). We recommend the locally hosted MongoDB option.
 
-### Using MongoDB Community Server Locally (Recommended)
+### Using MongoDB Locally
 
 * Download MongoDB Community Server [here](https://www.mongodb.com/try/download/community). The latest version only support Windows 10 and Server 2019. If you are on older OS you need to download Community Server Edition v4.2.
 * Install MongoDB using default instructions on screen.
 * Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases).
 * Navigate to `http://<ip or hostname>:7777/admin/`, setup Plex and when you get to the MongoDB setup, instead of `mongo:27017` use `localhost:27017`
 
-### Remote MongoDB Hosting (Not Recommended)
+### Remote MongoDB Hosting
 
 * Register for Atlas [here](https://www.mongodb.com/cloud/atlas/register).
 * Create a free cluster.![createfreecluster](https://user-images.githubusercontent.com/54862871/104341754-26035880-5520-11eb-881d-1b46777a9ccd.jpg)
@@ -36,22 +36,59 @@ The syntax should be `user:password@cluster.mongodb.net`
     * Click on `Environment Variables` at the bottom
     * Under `System Variables` scroll down until you see `Path` and double click on it
     * Click `New` and type `C:\NSSM`
-* Type `nssm install <servicename>`, then the NSSM service installer will start.
+* To start the installion of Petio as a service type:
+
+```dos
+nssm install petio
+```
+
 * In the `Application` window direct the path to where your `Petio.exe` is, and use the argument: `--port=7777`, then click install service.
-* To start the service use `nssm start <servicename>`
-* To check if the service is up and running use `nssm status <servicename>`
-* If you later wish to remove this service use `nssm remove <servicename>`
+* To start the service use
+
+```dos
+nssm start petio
+```
+
+* To check if the service is up and running use
+
+```dos
+nssm status petio
+```
+
+* If you later wish to remove this service use
+
+```dos
+nssm remove petio
+```
+
+* Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup).
 
 ### Using Shawl
 
 * Grab the latest release of [Shawl](https://github.com/mtkennerly/shawl/releases).
 * Shawl is portable, so place it anywhere you want on your system; we recommend the root of your `C:\` drive in a folder called `Shawl`.
 * Open up an administrator command prompt and navigate to the directory where you placed Shawl. In our case:
-  * `cd C:\Shawl`
+
+```dos
+cd C:\Shawl
+```
+
 * Create a service for Petio with Shawl using the command:
-  * `shawl.exe add --name Petio -- "C:\path\to\petio.exe"`
+
+```dos
+shawl.exe add --name Petio -- "C:\path\to\petio.exe"
+```
+
 * Then, start the Petio service like so (if you used PowerShell, replace `sc` by `sc.exe`):
-  * `sc start Petio`
-* Verify that Petio is running by navigating to [http://localhost:7777/admin](http://localhost:7777/admin) or by viewing the `.log` file that Shawl created for Petio in the same directory where you placed Shawl.
+
+```dos
+`sc start Petio`
+```
+
+* Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup) or by viewing the `.log` file that Shawl created for Petio in the same directory where you placed Shawl.
+
 * To stop Petio, use
-  * `sc stop Petio`.
+
+```dos
+sc stop Petio
+```
