@@ -101,7 +101,7 @@ sudo wget https://petio.tv/petio-0.3.6-alpha.zip
 * Extract Petio to the directory we just made:
 
 ```bash
-sudo unzip petio-0.2.18.1-alpha.zip -d /opt/Petio
+sudo unzip petio-0.3.6-alpha.zip -d /opt/Petio
 ```
 * Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup).
 
