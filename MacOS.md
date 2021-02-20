@@ -18,7 +18,7 @@ sudo curl -L https://petio.tv/petio-*.*.*-alpha.zip --output petio-*.*.*-alpha.z
 * Extract Petio to the directory we just made:
 
 ```bash
-sudo unzip petio-0.2.18.1-alpha.zip -d /opt/Petio
+sudo unzip petio-*.*.*-alpha.zip -d /opt/Petio
 ```
 
 * Start Petio:
