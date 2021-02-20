@@ -12,7 +12,7 @@ sudo mkdir /opt/Petio
 * Download the latest version of Petio:
 
 ```bash
-sudo curl -L https://petio.tv/petio-0.3.6-alpha.zip --output petio-0.3.6-alpha.zip
+sudo curl -L https://petio.tv/petio-*.*.*-alpha.zip --output petio-*.*.*-alpha.zip
 ```
 
 * Extract Petio to the directory we just made:
