@@ -82,7 +82,7 @@ shawl.exe add --name Petio -- "C:\path\to\petio.exe"
 * Then, start the Petio service like so (if you used PowerShell, replace `sc` by `sc.exe`):
 
 ```dos
-`sc start Petio`
+sc start Petio
 ```
 
 * To stop Petio, use
