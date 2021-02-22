@@ -92,3 +92,51 @@ sc stop Petio
 ```
 
 * Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup) or by viewing the `.log` file that Shawl created for Petio in the same directory where you placed Shawl.
+
+# Reverse proxies
+## Nginx
+
+## Caddy
+### Port forwarding:
+* Open port `80` and `443` if you don't know how to portforward you shuld check out [Portforward](https://portforward.com/router.htm) and find your router.
+### Firewall:
+* Open port `80` and `443` in your firewall, to open Windows Firewall, go to the Start menu, select Run, type `WF.msc` and then select OK.
+* Now click on Inbound Rules, then on the right side you want to click new rule.
+* Select Port click next.
+* Select TCP and type inn `80, 443` then next
+* Allow the connection and hit Next. Then just choose a name like "Caddy".
+### DNS:
+* Now you need to get DNS redirect setup some exaples you can get is [noip](https://www.noip.com/) or [DuckDNS](https://www.duckdns.org/). Just make sure you set the record type as “DNS Host (A)”.
+### Get Caddy server v2 
+* Download the newest release from here: [download](https://caddyserver.com/v2)
+* Create a folder named `Caddy` on root on the C drive or where you got windows installed.
+* Extract the caddy zip in the folder you just created.
+* Inn the new caddy folder make another folder called 'logs'
+### Make a Caddy file:
+* Create a new text file, rename it to `Caddyfile` and make sure it don't have an extension.
+* Inn the caddy file paste:
+```
+example.ddns.net {
+	encode gzip
+		log {
+			output file C:\caddy\logs\petio.log {
+				roll true			# Rotate logs, enabled by default
+				roll_size_mb 5			# Set max size 5 MB
+				roll_gzip true			# Whether to compress rolled files
+				roll_local_time true	        # Use localhost time
+				roll_keep 2		        # Keep at most 2 log files
+				roll_keep_days 7		# Keep log files for 7 days 
+			}
+		}
+    reverse_proxy localhost:7777
+}
+
+```
+* Remember to change DNS and port accordingly.
+### Start Caddy:
+* To start caddy you need to make a bat file just paste:
+```
+'cd C:\caddy
+    caddy run'
+```
+* If you wish to run it as service just folow the NSSM guide above and use the bat file for the service.
