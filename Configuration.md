@@ -68,7 +68,7 @@ You can add multiple Radarr servers to your Petio instance. This will show you h
 
 Click on `Add New`
 
-![radarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_0.png)
+![radarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_1.png)
 
 ### Radarr Step 2
 
@@ -78,19 +78,13 @@ If you are hosting Radarr behind a reverse proxy and have configured a base URL,
 
 You can obtain your Radarr API key by going to your Radarr instance and clicking on `Settings > General`.
 
-![radarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_1.png)
+![radarr_setup_2](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_2.png)
 
 ### Radarr Step 3
 
-Click `Save` and now hit `Test` to make sure you configured it correctly. You should see a little message near the top that says `Radarr Test Connection success!`
+Hit `Test` to make sure you configured it correctly. You will not be able to configure your `Profile` and `Path` without testing the connection ahead of time. You should see a little message on the bottom right that says `Radarr Test Connection success!`
 
-![radarr_setup_2](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_2.png)
-
-### Radarr Step 4
-
-Now that we've tested the connection with Radarr we need to go specify the Radarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values and make sure you select the `Enabled` checkbox.
-
-![radarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_3.png)
+![radarr_setup_2](https://github.com/petio-team/petio-docs/blob/master/img/radarr_setup_3.png)
 
 Once you are done hit `Save` and you are ready to requests movies!
 
@@ -100,7 +94,7 @@ Once you are done hit `Save` and you are ready to requests movies!
 
 Click on `Add New`
 
-![sonarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_0.png)
+![sonarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_1.png)
 
 ### Sonarr Step 2
 
@@ -110,18 +104,12 @@ If you are hosting Sonarr behind a reverse proxy and have configured a base URL,
 
 You can obtain your Sonarr API key by going to your Sonarr instance and clicking on `Settings > General`.
 
-![sonarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_1.png)
+![sonarr_setup_1](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_2.png)
 
 ### Sonarr Step 3
 
-Click `Save` and now hit `Test` to make sure you configured it correctly. You should see a little message near the top that says `Sonarr Test Connection success!`
+Hit `Test` to make sure you configured it correctly. You will not be able to configure your `Profile` and `Path` without testing the connection ahead of time. You should see a little message on the bottom right that says `Sonarr Test Connection success!`
 
-![sonarr_setup_2](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_2.png)
+![sonarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_2.png)
 
-### Sonarr Step 4
-
-Now that we've tested the connection with Sonarr we need to go specify the Sonarr profile and the path we want all Petio requests to be saved to. Click on `Edit` and fill in the appropriate values and make sure you select the `Enabled` checkbox.
-
-![sonarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_3.png)
-
-Once you are done hit `Save` and you are ready to requests TV Shows!
+Once you are done hit `Save` and you are ready to requests movies!

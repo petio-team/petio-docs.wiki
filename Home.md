@@ -4,7 +4,7 @@ This wiki is currently maintained by the community for the community. Feel free 
 
 1. [Installation](Installation)
 
-    * [Docker Compose](Docker-Compose)
+    * [Docker Compose](Docker)
     * [Linux](Linux)
     * [MacOS](MacOS)
     * [Windows](Windows)

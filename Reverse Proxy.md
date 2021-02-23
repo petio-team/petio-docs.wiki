@@ -24,20 +24,24 @@ server {
         resolver 127.0.0.11 valid=30s;
 # Change the line below to the IP of where Petio is installed if you aren't using Docker DNS
         set $upstream_app petio;
-# You can leave the next 3 lines as is, unless you are using a different port or you are somehow using HTTPS internally
+# You can leave the next 3 lines as is,
+# unless you are using a different port or you are somehow using HTTPS internally
         set $upstream_port 7777;
         set $upstream_proto http;
         proxy_pass $upstream_proto://$upstream_app:$upstream_port;
     }
 
-# This is optional and only if you want to protect your `/admin` endpoint with some sort of auth in front of it. No auth example is being provided
+# This is optional and only if you want to protect your `/admin` endpoint
+# with some sort of auth in front of it.
+# No auth example is being provided
     location /admin/ {
         include /config/nginx/proxy.conf;
 # Delete the line below if you aren't using Docker DNS
         resolver 127.0.0.11 valid=30s;
 # Change the line below to the IP of where Petio is installed if you aren't using Docker DNS
         set $upstream_app petio;
-# You can leave the next 3 lines as is, unless you are using a different port or you are somehow using HTTPS internally
+# You can leave the next 3 lines as is,
+# unless you are using a different port or you are somehow using HTTPS internally
         set $upstream_port 7777;
         set $upstream_proto http;
         proxy_pass $upstream_proto://$upstream_app:$upstream_port;
@@ -45,14 +49,15 @@ server {
 }
 ```
 
-Subdirectory Example. Make sure you've set a [base path](Configuration#base-path)
+Subdirectory Example. Make sure you've set a [base path](Configuration#base-p)
 
 ```nginx
 location ^~ /petio {
     include /config/nginx/proxy.conf;
 # Change the line below to the IP of where Petio is installed if you aren't using Docker DNS
     set $upstream_app petio;
-# You can leave the next 3 lines as is, unless you are using a different port or you are somehow using HTTPS internally
+# You can leave the next 3 lines as is,
+# unless you are using a different port or you are somehow using HTTPS internally
     set $upstream_port 7777;
     set $upstream_proto http;
     proxy_pass $upstream_proto://$upstream_app:$upstream_port;

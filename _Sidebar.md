@@ -4,7 +4,7 @@
 
 2. [Installation](Installation)
 
-    * [Docker Compose](Docker-Compose)
+    * [Docker Compose](Docker)
     * [Linux](Linux)
     * [MacOS](MacOS)
     * [Windows](Windows)
