@@ -44,3 +44,17 @@ server {
     }
 }
 ```
+
+Subdirectory Example. Make sure you've set a [base path](Configuration#base-path)
+
+```nginx
+location ^~ /petio {
+    include /config/nginx/proxy.conf;
+# Change the line below to the IP of where Petio is installed if you aren't using Docker DNS
+    set $upstream_app petio;
+# You can leave the next 3 lines as is, unless you are using a different port or you are somehow using HTTPS internally
+    set $upstream_port 7777;
+    set $upstream_proto http;
+    proxy_pass $upstream_proto://$upstream_app:$upstream_port;
+}
+```

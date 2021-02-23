@@ -44,11 +44,19 @@ The general settings tab has very simple settings that include the option to log
 
 ### Email
 
-This settings are pretty self-explanatory. You will need to specify the username and password you use to authenticate with your SMPT server, more often than not this is the same username/email and password you use to log in.
+These settings are pretty self-explanatory. You will need to specify the username and password you use to authenticate with your SMPT server, more often than not this is the same username/email and password you use to log in.
 
 The port will depend on your email provider but most places will default to `587`.
 
 If you are using Google make sure to click on the link at the bottom to create a "less secure app" that gives you a one time password that allows you to bypass 2FA.
+
+### Base Path
+
+A base path is helpful if you are wanting to serve Petio behind a reverse proxy using the subdirectory method, otherwise known as a `base URL`, `base path`, or `subdirectory`. Please see our [reverse proxy](reverse-proxy) section for more information and examples.
+
+### User Login
+
+This setting will determine which login method is used to login to Petio. For the admin panel you will **always** need a username/password but for the user panel you can specify `Standard Login` or `Fast Login`. The difference is that with `Fast Login` your users will only need to specify their Plex email/username whereas with `Standard Login` you will need to use your Plex email/username and password.
 
 ## Radarr
 
