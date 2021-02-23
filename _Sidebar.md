@@ -16,5 +16,6 @@
         * [Email](Configuration#email)
     * [Radarr](Configuration#radarr)
     * [Sonarr](Configuration#sonarr)
+    * [Reverse Proxy](Reverse-Proxy)
 
 4. [Troubleshooting](Troubleshooting)
