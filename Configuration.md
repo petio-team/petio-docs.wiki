@@ -112,4 +112,4 @@ Hit `Test` to make sure you configured it correctly. You will not be able to con
 
 ![sonarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_3.png)
 
-Once you are done hit `Save` and you are ready to requests movies!
+Once you are done hit `Save` and you are ready to requests TV Shows!
