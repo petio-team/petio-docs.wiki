@@ -110,6 +110,6 @@ You can obtain your Sonarr API key by going to your Sonarr instance and clicking
 
 Hit `Test` to make sure you configured it correctly. You will not be able to configure your `Profile` and `Path` without testing the connection ahead of time. You should see a little message on the bottom right that says `Sonarr Test Connection success!`
 
-![sonarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_2.png)
+![sonarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_3.png)
 
 Once you are done hit `Save` and you are ready to requests movies!
