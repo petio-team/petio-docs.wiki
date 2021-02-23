@@ -16,5 +16,6 @@ This wiki is currently maintained by the community for the community. Feel free 
         * [Email](Configuration#email)
     * [Radarr](Configuration#radarr)
     * [Sonarr](Configuration#sonarr)
+    * [Reverse Proxy](Reverse-Proxy)
 
 3. [Troubleshooting](Troubleshooting)
