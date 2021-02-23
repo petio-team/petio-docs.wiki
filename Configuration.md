@@ -44,7 +44,7 @@ The general settings tab has very simple settings that include the option to log
 
 ### Email
 
-These settings are pretty self-explanatory. You will need to specify the username and password you use to authenticate with your SMPT server, more often than not this is the same username/email and password you use to log in.
+These settings are pretty self-explanatory. You will need to specify the username and password you use to authenticate with your SMTP server, more often than not this is the same username/email and password you use to log in.
 
 The port will depend on your email provider but most places will default to `587`.
 
