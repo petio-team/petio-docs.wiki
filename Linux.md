@@ -5,28 +5,63 @@
 <details>
 
 ## Installing Petio
-* First make a directory for Petio:
+* Create a user for Petio:
+
+```bash
+sudo useradd -M --shell=/bin/false petio
+```  
+
+* Make a directory for Petio:
 
 ```bash
 sudo mkdir /opt/Petio
 ```
 
+* Change ownership of the directory for Petio:
+```bash
+sudo chown petio /opt/Petio
+```
+
 * Download the latest version of Petio:
 
 ```bash
-sudo wget https://petio.tv/petio-0.2.18.1-alpha.zip
+sudo wget https://petio.tv/petio-x.x.x-alpha.zip
 ```
 
 * Extract Petio to the directory we just made:
 
 ```bash
-sudo unzip petio-0.2.18.1-alpha.zip -d /opt/Petio
+sudo unzip petio-x.x.x-alpha.zip -d /opt/Petio
+```
+
+* Create the petio service with systemd:
+```bash
+sudo vi /etc/systemd/system/petio.service
+
+[Unit]
+Description=Petio a content request system
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=on-failure
+RestartSec=1
+ExecStart=/opt/Petio/bin/petio-linux
+User=petio
+
+[Install]
+WantedBy=multi-user.target
+```
+
+* Reload systemd:
+```bash
+sudo systemd daemon-reload
 ```
 
 * Start Petio:
-
 ```bash
-sudo '/opt/Petio/bin/petio-linux'
+sudo systemctl start petio
 ```
 
 * Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup).
@@ -86,23 +121,65 @@ sudo systemctl enable mongod
 <details>
 
 ## Installing Petio
-* First make a directory for Petio:
+* Create a user for Petio:
+
+```bash
+sudo useradd -M --shell=/bin/false petio
+```  
+
+* Make a directory for Petio:
 
 ```bash
 sudo mkdir /opt/Petio
 ```
 
+* Change ownership of the directory for Petio:
+```bash
+sudo chown petio /opt/Petio
+```
+
 * Download the latest version of Petio:
 
 ```bash
-sudo wget https://petio.tv/petio-0.3.6-alpha.zip
+sudo wget https://petio.tv/release/petio-x.x.x-alpha.zip
 ```
 
 * Extract Petio to the directory we just made:
 
 ```bash
-sudo unzip petio-0.3.6-alpha.zip -d /opt/Petio
+sudo unzip petio-x.x.x-alpha.zip -d /opt/Petio
 ```
+
+* Create the petio service with systemd:
+```bash
+sudo vi /etc/systemd/system/petio.service
+
+[Unit]
+Description=Petio a content request system
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=on-failure
+RestartSec=1
+ExecStart=/opt/Petio/bin/petio-linux
+User=petio
+
+[Install]
+WantedBy=multi-user.target
+```
+
+* Reload systemd:
+```bash
+sudo systemd daemon-reload
+```
+
+* Start Petio:
+```bash
+sudo systemctl start petio
+```
+
 * Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup).
 
 ### Installing MongoDB
