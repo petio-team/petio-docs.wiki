@@ -17,33 +17,34 @@ curl -OL https://github.com/petio-team/petio/blob/master/docker-compose.yml -o /
 Below you can find an example for the `docker-compose.yml`. In this example, `petio` and `mongo` are on a network called `petio-network`.
 
 ```YAML
-version: "3"
+version: '3'
 networks:
-  petio-network:
-    driver: bridge
+    petio-network:
+        driver: bridge
 services:
-  petio:
-    image: ghcr.io/petio-team/petio:latest
-    container_name: "petio"
-    hostname: petio
-    ports:
-      - "7777:7777"
-    networks:
-      - petio-network
-    volumes:
-      - ./config:/app/api/config
-      - ./logs:/app/logs
+    petio:
+        image: ghcr.io/petio-team/petio:dev
+        container_name: 'petio'
+        hostname: petio
+        ports:
+            - '7777:7777'
+        networks:
+            - petio-network
+        volumes:
+            - ./config:/app/api/config
+            - ./logs:/app/logs
+        user: '1000:1000'
 
-  mongo:
-    image: mongo:latest
-    container_name: "mongo"
-    hostname: mongo
-    ports:
-      - "27017:27017"
-    networks:
-      - petio-network
-    volumes:
-      - ./db:/data/db
+    mongo:
+        image: mongo:latest
+        container_name: 'mongo'
+        hostname: mongo
+        ports:
+            - '27017:27017'
+        networks:
+            - petio-network
+        volumes:
+            - ./db:/data/db
 
 ```
 
