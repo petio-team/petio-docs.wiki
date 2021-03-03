@@ -1,15 +1,16 @@
 # Installation
 
-### Ubuntu 20.04
+## Ubuntu 20.04
 
 <details>
 
-## Installing Petio
+### Installing Petio
+
 * Create a user for Petio:
 
 ```bash
 sudo useradd -M --shell=/bin/false petio
-```  
+```
 
 * Make a directory for Petio:
 
@@ -18,6 +19,7 @@ sudo mkdir /opt/Petio
 ```
 
 * Change ownership of the directory for Petio:
+
 ```bash
 sudo chown petio /opt/Petio
 ```
@@ -35,6 +37,7 @@ sudo unzip petio-x.x.x-alpha.zip -d /opt/Petio
 ```
 
 * Create the petio service with systemd:
+
 ```bash
 sudo vi /etc/systemd/system/petio.service
 
@@ -55,11 +58,13 @@ WantedBy=multi-user.target
 ```
 
 * Reload systemd:
+
 ```bash
 sudo systemd daemon-reload
 ```
 
 * Start Petio:
+
 ```bash
 sudo systemctl start petio
 ```
@@ -70,7 +75,7 @@ sudo systemctl start petio
 
 Petio supports two ways of connecting to a Mongo Database instance, [locally](#using-mongodb-locally) or [remote](#remote-mongodb-hosting). We recommend the locally hosted MongoDB option.
 
-## Using MongoDB Locally
+### Using MongoDB Locally
 
 * Import the public key used by the package management system:
 
@@ -114,18 +119,21 @@ sudo systemctl status mongod
 sudo systemctl enable mongod
 ```
 
-## Remote MongoDB Hosting
+### Remote MongoDB Hosting
+
 </details>
 
-### Red Hat / CentOS
+## Red Hat / CentOS
+
 <details>
 
-## Installing Petio
+### Installing Petio
+
 * Create a user for Petio:
 
 ```bash
 sudo useradd -M --shell=/bin/false petio
-```  
+```
 
 * Make a directory for Petio:
 
@@ -134,6 +142,7 @@ sudo mkdir /opt/Petio
 ```
 
 * Change ownership of the directory for Petio:
+
 ```bash
 sudo chown petio /opt/Petio
 ```
@@ -151,6 +160,7 @@ sudo unzip petio-x.x.x-alpha.zip -d /opt/Petio
 ```
 
 * Create the petio service with systemd:
+
 ```bash
 sudo vi /etc/systemd/system/petio.service
 
@@ -171,11 +181,13 @@ WantedBy=multi-user.target
 ```
 
 * Reload systemd:
+
 ```bash
 sudo systemd daemon-reload
 ```
 
 * Start Petio:
+
 ```bash
 sudo systemctl start petio
 ```
@@ -186,13 +198,18 @@ sudo systemctl start petio
 
 Petio supports two ways of connecting to a Mongo Database instance, [locally](#using-mongodb-locally) or [remote](#remote-mongodb-hosting). We recommend the locally hosted MongoDB option.
 
-## Using MongoDB Locally
-### Configure the package management system (yum).
+### Using MongoDB Locally
+
+### Configure the package management system (yum)
+
 * Create a /etc/yum.repos.d/mongodb-org-4.4.repo file so that you can install MongoDB directly using yum:
+
 ```bash
 sudo nano /etc/yum.repos.d/mongodb-org-4.4.repo
 ```
+
 * Paste in the nano / terminal window:
+
  ```bash
 [mongodb-org-4.4]
 name=MongoDB Repository
@@ -201,8 +218,10 @@ gpgcheck=1
 enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-4.4.asc
 ```
+
 * Press: "CTRL + O" to save and "CTRL+X" to exit.
 * To install the latest stable version of MongoDB, issue the following command:
+
  ```bash
 sudo yum install -y mongodb-org
 ```
@@ -224,4 +243,5 @@ sudo systemctl status mongod
 ```bash
 sudo systemctl enable mongod
 ```
+
 </details>

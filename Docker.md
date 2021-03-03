@@ -34,7 +34,6 @@ services:
             - ./config:/app/api/config
             - ./logs:/app/logs
         user: '1000:1000'
-
     mongo:
         image: mongo:latest
         container_name: 'mongo'
@@ -45,7 +44,6 @@ services:
             - petio-network
         volumes:
             - ./db:/data/db
-
 ```
 
 Once you configure the services, you need to spin up the container using `docker-compose up -d`. Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup).

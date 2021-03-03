@@ -1,11 +1,12 @@
 # Reverse Proxy
 
-We are not going to show you how to set up a reverse proxy, how to buy a domain or how to serve Petio behind a domain. This only aims to provide a very basic reverse proxy configuration example using Nginx.
+We are not going to show you how to set up a reverse proxy, how to buy a domain or how to serve Petio behind a domain. This only aims to provide a very basic reverse proxy configuration example using Nginx and Traefik.
 
 If you want to get started in learning about what a reverse proxy is, what SSL certs are, etc., we recommed [this guide](https://docs.linuxserver.io/general/swag).
+
 ## Nginx
 
-### Subdomain example
+### Nginx Subdomain example
 
 ```nginx
 server {
@@ -50,12 +51,9 @@ server {
 }
 ```
 
-<<<<<<< HEAD:Reverse Proxy.md
-Subdirectory Example. Make sure you've set a [base path](Configuration#base-p)
-=======
-### Subdirectory example
+### Nginx Subdirectory Example
+
 Make sure you've set a [base path](Configuration#base-path).
->>>>>>> b51d2bd0a55123a7e49b566afea7eb3fe6aab0cd:Reverse-Proxy.md
 
 ```nginx
 location ^~ /petio {
@@ -72,7 +70,8 @@ location ^~ /petio {
 
 ## Traefik (v2)
 
-### Subdomain example
+### Traefik Subdomain Example
+
 Assuming a basic setup like [the one in the Traefik documentation](https://doc.traefik.io/traefik/user-guides/docker-compose/acme-dns/) where an entrypoint called `websecure` exists, adding these labels to the Petio container should be the minimum that's needed to reverse proxy Petio.
 
 ``` yaml
