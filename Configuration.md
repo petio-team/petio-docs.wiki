@@ -62,7 +62,9 @@ This setting will determine which login method is used to login to Petio. For th
 
 You can add multiple Radarr servers to your Petio instance. This will show you how to connect an existing Radarr server to Petio.
 
-**Note: In the screenshots we assume you are using locally accessible docker containers that are on the same network and are on bridge mode.**
+**NOTE:** In the screenshots we assume you are using locally accessible docker containers that are on the same network and are on bridge mode.
+
+**NOTE:** We only support Radarr V3.
 
 ### Radarr Step 1
 
@@ -89,6 +91,12 @@ Hit `Test` to make sure you configured it correctly. You will not be able to con
 Once you are done hit `Save` and you are ready to requests movies!
 
 ## Sonarr
+
+You can add multiple Sonarr servers to your Petio instance. This will show you how to connect an existing Sonarr server to Petio.
+
+**NOTE:** In the screenshots we assume you are using locally accessible docker containers that are on the same network and are on bridge mode.
+
+**NOTE:** We support Sonarr V2/V3 for now. Once V3 is released as stable, V2 support will be dropped.
 
 ### Sonarr Step 1
 
