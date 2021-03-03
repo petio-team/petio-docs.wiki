@@ -35,6 +35,8 @@ sudo unzip petio-*.*.*-alpha.zip -d /opt/Petio
         <array>
             <string>/opt/Petio/bin/petio-macos</string>
         </array>
+        <key>RunAtLoad</key>
+        <true/>
     </dict>
 </plist>
 ```
