@@ -23,7 +23,7 @@ networks:
         driver: bridge
 services:
     petio:
-        image: ghcr.io/petio-team/petio:dev
+        image: ghcr.io/petio-team/petio:latest
         container_name: 'petio'
         hostname: petio
         ports:
