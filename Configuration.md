@@ -121,3 +121,11 @@ Hit `Test` to make sure you configured it correctly. You will not be able to con
 ![sonarr_setup_3](https://github.com/petio-team/petio-docs/blob/master/img/sonarr_setup_3.png)
 
 Once you are done hit `Save` and you are ready to requests TV Shows!
+
+## Console
+
+The console can be used to view the logs live. You can filter by `INFO`, `WARNING`, `ERROR` and `VERBOSE`.
+
+## Filter
+
+Filters can be used to send media to specific Sonarr / Radarr servers depending on their attributes. Multiple criteria can be specified using `AND`/`OR` operators. Any one of the `OR` conditions can trigger a match, whereas an `AND` operator must always be true for the entire filter to match.

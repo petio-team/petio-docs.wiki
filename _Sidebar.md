@@ -14,8 +14,12 @@
     * [First Time Setup](Configuration#first-time-setup)
     * [General Settings](Configuration#general-settings)
         * [Email](Configuration#email)
+        * [Base Path](Configuration#base-path)
+        * [User Login](Configuration#user-login)
     * [Radarr](Configuration#radarr)
     * [Sonarr](Configuration#sonarr)
+    * [Console](Configuration#console)
+    * [Filters](Configuration#filter)
     * [Reverse Proxy](Reverse-Proxy)
 
 4. [Troubleshooting](Troubleshooting)
