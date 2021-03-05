@@ -95,68 +95,8 @@ sc stop Petio
 
 ## Reverse Proxy
 
-You have the ability to serve Petio behind a reverse proxy. This is inherently more secure as you are not having to punch holes through your router firewall or your Windows firewall for every service you want to access remotely. By serving services behind a reverse proxy you are filtering all the traffic behind ports 80/443.
+You have the ability to serve Petio behind a reverse proxy. This is inherently more secure as you are not having to punch holes through your router's firewall or your Windows' firewall for every service you want to access remotely. By serving services behind a reverse proxy you are filtering all the traffic to ports 80/443. We recommend you read over our [reverse proxy](Reverse-Proxy) guide. We have some helpful examples and there is even one [specific to Windows](Reverse-Proxy#caddy-for-windows)
 
 ### Nginx
 
 ### Caddy
-
-#### Get Caddy Server
-
-* Download the newest release from here: [download](https://Caddyserver.com/v2)
-* Create a folder named `Caddy` on root of the `C:/` drive or where you got Windows installed.
-* Extract the Caddy zip in the folder you just created.
-* In the new Caddy folder make another folder called `logs`.
-
-#### Make a Caddy File
-
-* Create a new text file, rename it to `Caddyfile` and make sure it don't have an extension.
-* Inn the Caddy file paste:
-
-```json
-example.ddns.net {
-    encode gzip
-       log {
-                output file C:\Caddy\logs\petio.log
-                {
-                roll true       # Rotate logs, enabled by default
-                roll_size_mb 5      # Set max size 5 MB
-                roll_gzip true      # Whether to compress rolled files
-                roll_local_time true    # Use localhost time
-                roll_keep 2       # Keep at most 2 log files
-                roll_keep_days 7    # Keep log files for 7 days
-                }
-            }
-    reverse_proxy localhost:7777
-}
-```
-
-* Remember to change `localhost` and port accordingly.
-
-#### Start Caddy
-
-* You have two ways to run Caddy.
-  * You can do it manually by creating a bat file:
-
-    ```cmd
-    'cd C:\Caddy
-    Caddy run'
-    ```
-
-  * You can run it as a service. Just folow the [NSSM](#nssm) or [Shawl](#shawl) guides above.
-
-#### Port Forwarding
-
-* Open port `80` and `443` if you don't know how to port forward you should check out [Portforward](https://portforward.com/router.htm) and find your router.
-
-#### Firewall
-
-* Open port `80` and `443` in your firewall, to open Windows Firewall, go to the Start menu, select Run, type `WF.msc` and then select OK.
-* Now click on Inbound Rules, then on the right side you want to click new rule.
-* Select Port click next.
-* Select TCP and type inn `80, 443` then next
-* Allow the connection and hit Next. Then just choose a name like "Caddy".
-
-#### DNS
-
-* Now you need to get DNS redirect setup some exaples you can get is [noip](https://www.noip.com/) or [DuckDNS](https://www.duckdns.org/). Just make sure you set the record type as “DNS Host (A)”.
