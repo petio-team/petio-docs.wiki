@@ -95,7 +95,7 @@ sc stop Petio
 
 ## Reverse Proxy
 
-You have the ability to serve Petio behind a reverse proxy. This is inherently more secure as you are not having to punch holes through your router's firewall or your Windows' firewall for every service you want to access remotely. By serving services behind a reverse proxy you are filtering all the traffic to ports 80/443. We recommend you read over our [reverse proxy](Reverse-Proxy) guide. We have some helpful examples and there is even one [specific to Windows](Reverse-Proxy#caddy-for-windows)
+You have the ability to serve Petio behind a reverse proxy. This is inherently more secure as you are not having to punch holes through your router's firewall or your Windows' firewall for every service you want to access remotely. By serving services behind a reverse proxy you are filtering all the traffic to ports 80/443. We recommend you read over our [reverse proxy](Reverse-Proxy#reverse-proxy) guide. We have some helpful examples and there is even one [specific to Windows](Reverse-Proxy#caddy-for-windows)
 
 ### Nginx
 

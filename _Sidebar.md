@@ -2,14 +2,16 @@
 
 1. [Home](Home)
 
-2. [Installation](Installation)
+2. [FAQ](FAQ)
+
+3. [Installation](Installation)
 
     * [Docker Compose](Docker)
     * [Linux](Linux)
     * [MacOS](MacOS)
     * [Windows](Windows)
 
-3. [Configuration](Configuration)
+4. [Configuration](Configuration)
 
     * [First Time Setup](Configuration#first-time-setup)
     * [General Settings](Configuration#general-settings)
@@ -20,6 +22,6 @@
     * [Sonarr](Configuration#sonarr)
     * [Console](Configuration#console)
     * [Filters](Configuration#filter)
-    * [Reverse Proxy](Reverse-Proxy)
+    * [Reverse Proxy](Reverse-Proxy#reverse-proxy)
 
-4. [Troubleshooting](Troubleshooting)
+5. [Troubleshooting](Troubleshooting)

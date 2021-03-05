@@ -2,14 +2,16 @@
 
 This wiki is currently maintained by the community for the community. Feel free to contribute :)
 
-1. [Installation](Installation)
+1. [FAQ](FAQ)
+
+2. [Installation](Installation)
 
     * [Docker Compose](Docker)
     * [Linux](Linux)
     * [MacOS](MacOS)
     * [Windows](Windows)
 
-2. [Configuration](Configuration)
+3. [Configuration](Configuration)
 
     * [First Time Setup](Configuration#first-time-setup)
     * [General Settings](Configuration#general-settings)
@@ -20,6 +22,6 @@ This wiki is currently maintained by the community for the community. Feel free 
     * [Sonarr](Configuration#sonarr)
     * [Console](Configuration#console)
     * [Filters](Configuration#filter)
-    * [Reverse Proxy](Reverse-Proxy)
+    * [Reverse Proxy](Reverse-Proxy#reverse-proxy)
 
-3. [Troubleshooting](Troubleshooting)
+4. [Troubleshooting](Troubleshooting)
