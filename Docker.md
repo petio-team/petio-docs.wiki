@@ -43,6 +43,8 @@ services:
         image: mongo:latest
         container_name: 'mongo'
         hostname: mongo
+        ports:
+            - '27017:27017'
         networks:
             - petio-network
         volumes:
