@@ -10,7 +10,7 @@ Petio supports two ways of connecting to a Mongo Database instance, [locally](#u
 
 * Download MongoDB Community Server [here](https://www.mongodb.com/try/download/community). The latest version only support Windows 10 and Server 2019. If you are on older OS you need to download Community Server Edition v4.2.
 * Install MongoDB using default instructions on screen.
-* Download the latest version of Petio from [Releases](https://github.com/petio-team/petio/releases).
+* Download the latest version of Petio from [Petio Website](https://petio.tv/releases/latest).
 * Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup). When you get to the MongoDB setup, instead of `mongo:27017` use `localhost:27017`.
 
 ### Remote MongoDB Hosting
