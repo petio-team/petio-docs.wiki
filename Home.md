@@ -6,10 +6,25 @@ This wiki is currently maintained by the community for the community. Feel free 
 
 2. [Installation](Installation)
 
-    * [Docker Compose](Docker)
+    * [Docker](Docker)
+      * [Docker CLI](Docker#docker-cli)
+      * [Docker Compose](Docker#docker-compose)
     * [Linux](Linux)
+      * [Ubuntu](Linux#installing-petio-on-ubuntu)
+        * [MongoDB Local](Linux#using-mongodb-locally-on-ubuntu)
+        * [MongDB Remote](Linux#remote-mongodb-hosting-on-ubuntu)
+      * [Red Hat / CentOS](Linux#installing-petio-on-red-hat--centos)
+        * [MongoDB Local](Linux#using-mongodb-locally-on-red-hat--centos)
+        * [MongoDB Remote](Linux#using-mongodb-remotely-on-red-hat--centos)
     * [MacOS](MacOS)
+      * [Running As A Service](MacOS#running-petio-as-a-service)
+      * [MongoDB Local](MacOS#using-mongodb-locally)
+      * [MongoDB Remote](MacOS#using-mongodb-remotely)
     * [Windows](Windows)
+      * [NSSM](Windows#using-nssm)
+      * [Shawl](Windows#using-shawl)
+      * [MongoDB Local](Windows#using-mongodb-locally)
+      * [MongoDB Remote](Windows#remote-mongodb-hosting)
 
 3. [Configuration](Configuration)
 
