@@ -37,6 +37,7 @@
     * [Sonarr](Configuration#sonarr)
     * [Console](Configuration#console)
     * [Filters](Configuration#filter)
-    * [Reverse Proxy](Reverse-Proxy#reverse-proxy)
 
-5. [Troubleshooting](Troubleshooting)
+5. [Reverse Proxy](Reverse-Proxy#reverse-proxy)
+
+6. [Troubleshooting](Troubleshooting)

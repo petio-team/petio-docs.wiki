@@ -37,6 +37,7 @@ This wiki is currently maintained by the community for the community. Feel free 
     * [Sonarr](Configuration#sonarr)
     * [Console](Configuration#console)
     * [Filters](Configuration#filter)
-    * [Reverse Proxy](Reverse-Proxy#reverse-proxy)
 
-4. [Troubleshooting](Troubleshooting)
+4. [Reverse Proxy](Reverse-Proxy#reverse-proxy)
+
+5. [Troubleshooting](Troubleshooting)
