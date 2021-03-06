@@ -1,10 +1,10 @@
 # Installation
 
+Petio can be installed on most Linux distros. Below we provide instructions for Ubuntu and CentOS.
+
 ## Ubuntu 20.04
 
-<details>
-
-### Installing Petio
+### Installing Petio on Ubuntu
 
 * Create a user for Petio:
 
@@ -71,11 +71,11 @@ sudo systemctl start petio
 
 * Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup).
 
-### Installing MongoDB
+### Installing MongoDB on Ubuntu
 
-Petio supports two ways of connecting to a Mongo Database instance, [locally](#using-mongodb-locally) or [remote](#remote-mongodb-hosting). We recommend the locally hosted MongoDB option.
+Petio supports two ways of connecting to a Mongo Database instance, [locally](#using-mongodb-locally-on-ubuntu) or [remote](#remote-mongodb-hosting-on-ubuntu). We recommend the locally hosted MongoDB option.
 
-### Using MongoDB Locally
+#### Using MongoDB Locally on Ubuntu
 
 * Import the public key used by the package management system:
 
@@ -119,15 +119,13 @@ sudo systemctl status mongod
 sudo systemctl enable mongod
 ```
 
-### Remote MongoDB Hosting
+#### Remote MongoDB Hosting on Ubuntu
 
 </details>
 
 ## Red Hat / CentOS
 
-<details>
-
-### Installing Petio
+### Installing Petio on Red Hat / CentOS
 
 * Create a user for Petio:
 
@@ -194,13 +192,13 @@ sudo systemctl start petio
 
 * Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup).
 
-### Installing MongoDB
+### Installing MongoDB on Red Hat / CentOS
 
-Petio supports two ways of connecting to a Mongo Database instance, [locally](#using-mongodb-locally) or [remote](#remote-mongodb-hosting). We recommend the locally hosted MongoDB option.
+Petio supports two ways of connecting to a Mongo Database instance, [locally](#using-mongodb-locally-on-red-hat--centos) or [remote](#using-mongodb-remotely-on-red-hat--centos). We recommend the locally hosted MongoDB option.
 
-### Using MongoDB Locally
+### Using MongoDB Locally on Red Hat / CentOS
 
-### Configure the package management system (yum)
+#### Configure the package management system (yum)
 
 * Create a /etc/yum.repos.d/mongodb-org-4.4.repo file so that you can install MongoDB directly using yum:
 
@@ -210,7 +208,7 @@ sudo nano /etc/yum.repos.d/mongodb-org-4.4.repo
 
 * Paste in the nano / terminal window:
 
- ```bash
+```bash
 [mongodb-org-4.4]
 name=MongoDB Repository
 baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/4.4/x86_64/
@@ -222,7 +220,7 @@ gpgkey=https://www.mongodb.org/static/pgp/server-4.4.asc
 * Press: "CTRL + O" to save and "CTRL+X" to exit.
 * To install the latest stable version of MongoDB, issue the following command:
 
- ```bash
+```bash
 sudo yum install -y mongodb-org
 ```
 
@@ -244,4 +242,4 @@ sudo systemctl status mongod
 sudo systemctl enable mongod
 ```
 
-</details>
+#### Using MongoDB Remotely on Red Hat / CentOS
