@@ -129,6 +129,23 @@ location ^~ /petio {
     proxy_pass $upstream_proto://$upstream_app:$upstream_port;
 }
 ```
+## Nginx Proxy Manager
+Expose web services on your network · Free SSL with Let's Encrypt · Designed with security in mind · Perfect for home networks
+* Install the latest version of NGINX Proxy Manager: [Link](https://nginxproxymanager.com/#quick-setup/).
+* Click on proxy host on dashboard.
+* Click Add proxy host
+### Details tab:
+* Doman names: add your domain example: "example.duckdns.org".
+* Scheme: keep at http.
+* Forward hostname / ip: add your host ip example: "192.168.X.X or localhost".
+* Forward port: add the port for petio "7777".
+* Access list: set to "Publicly Accessible".
+### SSL tab:
+* SSL Certificate: Select "Request a new SSL Certificate".
+* Enable "Force SSL"
+* Email address for Let's Encrypt: type inn the email you want to use for registration on Let's encrypt.
+* Click on the "I Agree to the Let's Encryot Terms of Serivce".
+* Hit save and your all done. Now you shuld be able to accses Petio from your domain name.
 
 ## Traefik (v2)
 
