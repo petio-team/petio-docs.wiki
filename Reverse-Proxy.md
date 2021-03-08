@@ -140,6 +140,8 @@ Expose web services on your network · Free SSL with Let's Encrypt · Designed w
 * Forward hostname / ip: add your host ip example: "192.168.X.X or localhost".
 * Forward port: add the port for petio "7777".
 * Access list: set to "Publicly Accessible".
+
+![Nginx_Proxy_Manager_Details](https://github.com/petio-team/petio-docs/blob/master/img/Nginx_Proxy_Manager_Details.png)
 ### SSL tab:
 * SSL Certificate: Select "Request a new SSL Certificate".
 * Enable "Force SSL"
@@ -147,6 +149,8 @@ Expose web services on your network · Free SSL with Let's Encrypt · Designed w
 * Click on the "I Agree to the Let's Encryot Terms of Serivce".
 * Hit save and your all done. Now you shuld be able to accses Petio from your domain name.
 
+
+![Nginx_Proxy_Manager_SSL](https://github.com/petio-team/petio-docs/blob/master/img/Nginx_Proxy_Manager_SSL.png)
 ## Traefik (v2)
 
 ### Traefik Subdomain Example
