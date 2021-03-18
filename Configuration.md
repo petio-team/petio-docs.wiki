@@ -64,7 +64,7 @@ This setting will determine which login method is used to login to Petio. For th
 * Click `integrations`.
 * Click `Webhooks`.
 * Click `New Webhook`.
-* Give it a `name` and select the `correct channle` then copy `Webhook URL` and save.
+* Give it a `name` and select the `correct channel` then copy `Webhook URL` and save.
 * Go to petio then Admin panel -> Settings. Scroll down until you find `Discord`.
 * Paste the `webhook url` -> Save -> Test.
 
