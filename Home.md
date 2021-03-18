@@ -36,7 +36,7 @@ This wiki is currently maintained by the community for the community. Feel free 
         * [Email](Configuration#email)
         * [Base Path](Configuration#base-path)
         * [User Login](Configuration#user-login)
-        * [Petio discord notification bot](Configuration#Petio-discord-notification-bot)
+        * [Discord](Configuration#Petio-discord-notification-bot)
     * [Radarr](Configuration#radarr)
     * [Sonarr](Configuration#sonarr)
     * [Console](Configuration#console)
