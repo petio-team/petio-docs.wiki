@@ -58,6 +58,16 @@ A base path is helpful if you are wanting to serve Petio behind a reverse proxy 
 
 This setting will determine which login method is used to login to Petio. For the admin panel you will **always** need a username/password but for the user panel you can specify `Standard Login` or `Fast Login`. The difference is that with `Fast Login` your users will only need to specify their Plex email/username whereas with `Standard Login` you will need to use your Plex email/username and password.
 
+### Petio discord notification bot
+* Create a new chat or use an existing one.
+* Click `Edit Channel`.
+* Click `integrations`.
+* Click `Webhooks`.
+* Click `New Webhook`.
+* Give it a `name` and select the `correct channle` then copy `Webhook URL` and save.
+* Go to petio then Admin panel -> Settings. Scroll down until you find `Discord`.
+* Paste the `webhook url` -> Save -> Test.
+
 ## Radarr
 
 You can add multiple Radarr servers to your Petio instance. This will show you how to connect an existing Radarr server to Petio.
