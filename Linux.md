@@ -79,7 +79,7 @@ sudo chown petio /opt/Petio
 * Download the latest version of Petio:
 
 ```bash
-sudo wget https://petio.tv/releases/latest -o /opt/Petio
+sudo wget https://petio.tv/releases/latest
 ```
 
 * Extract Petio to the directory we just made:
