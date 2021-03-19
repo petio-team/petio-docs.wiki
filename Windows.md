@@ -27,6 +27,8 @@ The syntax should be `user:password@cluster.mongodb.net`.
 
 ## Running Petio As A Service
 
+First of all, download the Petio binaries from the [downloads page](https://petio.tv/downloads/) and extract the zip file to a convenient location. (We recommend at the root of your `C:` drive, i.e: `C:\Petio`.) Note that the folders from the zip file (`config` and `views` at the time of this writing) need to stay in the same folder as the binary itself.
+
 ### Using NSSM
 
 * Download the latest release of [NSSM](https://nssm.cc/download)
