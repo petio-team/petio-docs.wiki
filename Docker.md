@@ -52,6 +52,8 @@ services:
         networks:
             - petio-network
         user: '1000:1000'
+        depends_on:
+            - mongo
         environment:
             - TZ=Etc/UTC
         volumes:
@@ -66,6 +68,7 @@ services:
             - '27017:27017'
         networks:
             - petio-network
+        user: '1000:1000'
         volumes:
             - ./db:/data/db
 
