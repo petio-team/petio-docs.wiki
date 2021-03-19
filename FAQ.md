@@ -8,3 +8,15 @@
 
 * I can't log in to the admin portal
   * When you first set up Petio, you set up a custom password. Make sure you are using the correct password and not your Plex password.
+
+* Wrong username / user does not exist
+  * Usernames are case sensitive
+
+* Can I translate or get Petio in my language?
+  * Translations will be apart of the next development phase using i18n strings
+
+* Why does my request have a yellow warning?
+  * A tv request without a TVDB ID can't be passed to Sonarr, this is usually because TMDb doesn't have a TVDB ID for this show yet. Petio will check for the TVDB ID as part of a cron and once one is found it will be processed. You can also manualy add one to TMDB
+
+* Why are all my requests pending?
+  * Are your requests being approved? Take a look at the user profiles
