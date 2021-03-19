@@ -30,7 +30,7 @@ There are two ways you can install Petio using Docker Compose. You can either do
 To download the Docker Compose file you run the following command:
 
 ```bash
-curl -OL https://github.com/petio-team/petio/blob/master/docker-compose.yml -o /path/to/location
+curl -OL https://github.com/petio-team/petio/raw/master/docker-compose.yml -o /path/to/location
 ```
 
 Below you can find an example for the `docker-compose.yml`. In this example, `petio` and `mongo` are on a network called `petio-network`.
