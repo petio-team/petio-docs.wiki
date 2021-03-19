@@ -85,7 +85,7 @@ sudo wget https://petio.tv/releases/latest -O petio-latest.zip
 * Extract Petio to the directory we just made:
 
 ```bash
-sudo unzip petio-x.x.x-alpha.zip -d /opt/Petio
+sudo unzip petio-latest.zip -d /opt/Petio
 ```
 
 * Create the petio service with systemd:
@@ -207,7 +207,7 @@ sudo wget https://petio.tv/releases/latest -O petio-latest.zip
 * Extract Petio to the directory we just made:
 
 ```bash
-sudo unzip petio-x.x.x-alpha.zip -d /opt/Petio
+sudo unzip petio-latest.zip -d /opt/Petio
 ```
 
 * Create the petio service with systemd:
