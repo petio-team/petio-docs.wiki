@@ -4,6 +4,25 @@ We will go over how to install Petio using [Docker](https://docs.docker.com/engi
 
 ## Docker CLI
 
+```docker
+docker run --rm \
+    --name petio \
+    -p 7777:7777 \
+    -e TZ="Etc/UTC" \
+    --user 1000:1000 \
+    -v /<host_folder_config>:/app/api/config \
+    petio-team/petio
+```
+
+```docker
+docker run --rm \
+    --name mongo \
+    -e TZ="Etc/UTC" \
+    --user 1000:1000 \
+    -v /<host_folder_db>:/data/db \
+    mongo
+```
+
 ## Docker Compose
 
 There are two ways you can install Petio using Docker Compose. You can either download the `docker-compose.yml` from the repo and place it in a folder where you will run `docker-compose` from or you can add it to an existing `docker-compose.yml`.

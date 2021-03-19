@@ -2,6 +2,34 @@
 
 **Note** Macs with the new M1 chip (arm64 arch) do not yet support Mongo locally installed. Please use either [Remote MongoDB Hosting](#remote-mongodb-hosting) or [Docker Compose](Docker).
 
+## Installing MongoDB
+
+Petio supports two ways of connecting to a Mongo Database instance, [locally](#using-mongodb-locally) or [remote](#remote-mongodb-hosting). We recommend the locally hosted MongoDB option.
+
+## Using MongoDB Locally
+
+Note - Install [homebrew](https://brew.sh/#install) to run the following commands
+
+* Add the Official MongoDB Repo to homebrew:
+
+```bash
+brew tap mongodb/brew
+```
+
+* Install MongoDB:
+
+```bash
+brew install mongodb-community@4.4
+```
+
+* Start MongoDB as a service:
+
+```bash
+brew services start mongodb-community
+```
+
+## Remote MongoDB Hosting
+
 ## Running Petio As A Service
 
 * First make a directory for Petio:
@@ -67,31 +95,3 @@ launchctl list | grep tv.petio
 ```bash
 launchctl stop tv.petio
 ```
-
-## Installing MongoDB
-
-Petio supports two ways of connecting to a Mongo Database instance, [locally](#using-mongodb-locally) or [remote](#remote-mongodb-hosting). We recommend the locally hosted MongoDB option.
-
-## Using MongoDB Locally
-
-Note - Install [homebrew](https://brew.sh/#install) to run the following commands
-
-* Add the Official MongoDB Repo to homebrew:
-
-```bash
-brew tap mongodb/brew
-```
-
-* Install MongoDB:
-
-```bash
-brew install mongodb-community@4.4
-```
-
-* Start MongoDB as a service:
-
-```bash
-brew services start mongodb-community
-```
-
-## Remote MongoDB Hosting
