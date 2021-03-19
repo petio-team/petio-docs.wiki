@@ -17,3 +17,7 @@ The next page will allow you to configure the container like all the others on U
 ![unraid_container_settings](https://github.com/petio-team/petio-docs/blob/master/img/unraid_container_settings.png)
 
 ## Community Applications
+
+## MongoDB
+
+Make sure you also setup a MongoDB instance to connect petio to.
