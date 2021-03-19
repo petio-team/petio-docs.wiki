@@ -142,7 +142,7 @@ sudo systemctl stop petio
 ```
 * Remove the file you downloaded so you are ready for a new update later on.
 ```bash
- sudo rm petio-latest
+ sudo rm petio-latest.zip
 ```
 
 ## Red Hat / CentOS
