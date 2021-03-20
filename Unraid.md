@@ -18,6 +18,14 @@ The next page will allow you to configure the container like all the others on U
 
 ## Community Applications
 
+Go to the Apps page within unraid and search for petio. You can use either ChargingCosmonaut's (Official) or hotio's template. 
+
+![unraid_ca_search](https://github.com/petio-team/petio-docs/blob/master/img/unraid_template_ca.png)
+
+The next page will allow you to configure the container like all the others on Unraid.
+
+![unraid_container_settings](https://github.com/petio-team/petio-docs/blob/master/img/unraid_container_settings.png)
+
 ## MongoDB
 
 Make sure you also setup a MongoDB instance to connect petio to.
