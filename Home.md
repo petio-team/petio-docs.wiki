@@ -14,7 +14,7 @@ This wiki is currently maintained by the community for the community. Feel free 
         * [MongoDB Local](Linux#using-mongodb-locally-on-ubuntu)
         * [MongDB Remote](Linux#remote-mongodb-hosting-on-ubuntu)
         * [Installing Petio On Ubuntu](Linux#installing-petio-on-ubuntu)
-        * [Update Petio](Update-Petio)
+        * [Update Petio](Linux#Update-Petio)
       * [Red Hat / CentOS](Linux#red-hat--centos)
         * [MongoDB Local](Linux#using-mongodb-locally-on-red-hat--centos)
         * [MongoDB Remote](Linux#using-mongodb-remotely-on-red-hat--centos)
