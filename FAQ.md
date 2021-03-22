@@ -29,3 +29,9 @@
 
 * Why are all my requests pending?
   * Are your requests being approved? Take a look at the user profiles
+
+* General notifications question
+  * The current notification system will undergo an overhaul.
+
+* Will you support Lidarr?
+  * Lidarr support is planned
