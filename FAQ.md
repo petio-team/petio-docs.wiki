@@ -35,3 +35,6 @@
 
 * Will you support Lidarr?
   * Lidarr support is planned
+
+* Backup Option?
+  * Backup options are planned including database backup
