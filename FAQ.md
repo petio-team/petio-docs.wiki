@@ -15,6 +15,9 @@
 * Can I request a single season?
   * We only support request for a complete series, although season requests are part of our roadmap.
 
+* Does Petio scan my Plex libraries for existing content?
+  * Yes, a partial scan is ran every 30 mins and a full scan is ran everyday at midnight.
+
 * I can't log in to the admin portal
   * When you first set up Petio, you set up a custom password. Make sure you are using the correct password and not your Plex password.
 
