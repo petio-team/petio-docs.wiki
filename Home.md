@@ -21,7 +21,7 @@ This wiki is currently maintained by the community for the community. Feel free 
       * [Debian 10](Linux#Debian-10)
         * [MongoDB Local](Linux#Installing-MongoDB-on-Debian-10)
         * [Installing Petio On Debian 10](Linux#Installing-Petio-on-Debian-10)
-        * [Update Petio](Linux#Update-Petio)
+      * [Update Petio on linux](Linux#Update-Petio-on-linux)
     * [Unraid](Unraid)
        * [Template](Unraid#template)
        * [Community Applications](Unraid#community-applications)
