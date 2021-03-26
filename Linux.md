@@ -362,7 +362,7 @@ sudo systemctl start petio
 
 * Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup).
 
-## Update Petio
+## Update Petio on linux
 * Stop the Petio service.
 ```bash 
 sudo systemctl stop petio
