@@ -123,28 +123,6 @@ sudo systemctl start petio
 
 * Once this is complete you can navigate to `http://<ip or hostname>:7777/admin/` to start [configuring Petio](https://github.com/petio-team/petio-docs/wiki/Configuration#first-time-setup).
 
-## Update Petio
-* Stop the Petio service.
-```bash 
-sudo systemctl stop petio
-```
-* Download the latest version of Petio.
-```bash
- sudo wget https://petio.tv/releases/latest -O petio-latest.zip
-```
-* Extract to petio folder.
-```bash
- sudo unzip petio-latest.zip -d /opt/Petio
-```
-* Start Petio service.
-```bash
- sudo systemctl start petio
-```
-* Remove the file you downloaded so you are ready for a new update later on.
-```bash
- sudo rm petio-latest.zip
-```
-
 ## Red Hat / CentOS
 
 ### Installing MongoDB on Red Hat / CentOS
